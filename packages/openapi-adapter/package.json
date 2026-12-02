@@ -22,10 +22,10 @@
   },
   "dependencies": {
     "@mcpgen/domain": "workspace:*",
-    "@scalar/json-magic": "0.22.0",
-    "@scalar/openapi-parser": "0.29.27"
+    "@scalar/json-magic": "0.23.1",
+    "@scalar/openapi-parser": "0.29.29"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6"
+    "@types/node": "^26.6.11"
   }
 }

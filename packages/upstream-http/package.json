@@ -27,6 +27,6 @@
     "@mcpgen/upstream-auth": "workspace:*"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6"
+    "@types/node": "^26.6.11"
   }
 }
